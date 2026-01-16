@@ -1,0 +1,74 @@
+
+/* url(https://colorhunt.co/palette/113f6734699a58a0c8fdf5aa) */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+background-color: #F9F8F6;
+color: #444444;
+font-family: montserrat;
+padding-left: 20px;
+padding-right: 20px;
+margin-top: 0px;
+}
+
+h1 {
+    text-align: center;
+    font-family:lato;
+    font-size: 50px;
+    color: #113F67;
+
+}
+
+h2 {
+    font-family:lato;
+    color: #1C4D8D;
+}
+
+p {
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.5em;
+
+}
+
+a {
+    color: #1C4D8D;
+    text-decoration: none;
+}
+
+li{
+    line-height: 2em;
+}
+
+
+img {
+width: 500px;
+float: right;
+}
+
+.hero{
+    background-image: url(https://www.pba.edu/wp-content/uploads/2023/05/academics-bilogy-laboratory-microscope-science-female-pba-palm-beach-atlantic-university-1600x900-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    line-height: 1em;
+    color:#F9F8F6;
+    font-size: 160px;
+    font-family: lato;
+    font-weight:600;
+    padding-top: 100px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    text-shadow: 2px 2px #0F2854;
+}
+
+.ombre {
+    width: 100%;
+    height: 40px;
+    background: #4d8da8;
+    background: linear-gradient(90deg,rgba(77, 141, 168, 1) 0%, rgba(247, 240, 200, 1) 50%, rgba(77, 141, 168, 1) 100%);
+    margin-top: 50px;
+}
